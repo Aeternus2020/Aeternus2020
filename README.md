@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Olena
 
-<!--
-**Aeternus2020/Aeternus2020** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a React Native / Front-End Developer focused on building clean, practical product interfaces.
 
-Here are some ideas to get you started:
+I work mostly with React Native, Expo, React, TypeScript, Firebase, GraphQL, and modern frontend tooling. I like taking a feature from idea to working UI: understanding the flow, connecting data, handling edge cases, and making the experience feel clear for the user.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Right now I'm working on mobile and frontend projects, with a strong interest in cross-platform apps, authenticated flows, dashboards, and product-focused UI.
+
+Outside pure frontend work, I also have hands-on IT infrastructure experience, which helps me understand how software fits into real systems, users, access, deployment, and support.
+
+## Tech I use
+
+React Native · Expo · React · TypeScript · JavaScript · Firebase · GraphQL · Apollo Client · Redux Toolkit · MUI · Vite
+
+## Find me
+
+LinkedIn: https://www.linkedin.com/in/olena-hodyna-fe1606/
