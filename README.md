@@ -4,8 +4,6 @@ I'm a React Native / Front-End Developer focused on building clean, practical pr
 
 I work mostly with React Native, Expo, React, TypeScript, Firebase, GraphQL, and modern frontend tooling. I like taking a feature from idea to working UI: understanding the flow, connecting data, handling edge cases, and making the experience feel clear for the user.
 
-Right now I'm working on mobile and frontend projects, with a strong interest in cross-platform apps, authenticated flows, dashboards, and product-focused UI.
-
 Outside pure frontend work, I also have hands-on IT infrastructure experience, which helps me understand how software fits into real systems, users, access, deployment, and support.
 
 ## Tech I use
